@@ -1,0 +1,17 @@
+MARKETLAB - RESULTADOS DEL MODELADO MATEMATICO
+=======================================================
+
+Los ajustes utilizan las medianas de las diez mediciones por tamano.
+La unidad del tiempo es el microsegundo (us).
+
+Modelo lineal - Busqueda secuencial
+t(n) = 0.0489392701*n + 6.28613185 (microsegundos)
+R2: 0.99091660
+RMSE: 1.68897623 us
+
+Modelo cuadratico - Bubble Sort
+t(n) = 0.042566856*n^2 + 13.6441391*n - 1822.692626 (microsegundos)
+R2: 0.99725544
+RMSE: 1393.17041588 us
+
+NOTA: Las ecuaciones son ajustes empiricos sobre los tamanos de entrada medidos. No deben interpretarse como predicciones garantizadas fuera del intervalo experimental.
