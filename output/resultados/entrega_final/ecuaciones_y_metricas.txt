@@ -1,0 +1,18 @@
+MODELO LINEAL
+t(n) = 48.9392701n + 6286.13184999
+R² = 0.990916601548
+RMSE = 1688.97622564
+
+ANÁLISIS DEL MODELO CUADRÁTICO
+
+t(n) = 42.5668559983n² + 13644.1391031n + -1822692.62587
+a = 42.5668559983; b = 13644.1391031; c = -1822692.62587
+Concavidad: hacia arriba
+Vértice: (-160.267170115, -2916046.40723)
+Tipo: mínimo matemático
+¿Está dentro del intervalo medido?: No
+Discriminante: 496507710.003
+Raíces reales: -422.001945205, 101.467604975
+
+El vértice solo representa un óptimo dentro del intervalo si su coordenada n cae entre los tamaños realmente medidos.
+Las raíces son soluciones algebraicas del ajuste. No deben interpretarse automáticamente como tiempos físicamente válidos.
